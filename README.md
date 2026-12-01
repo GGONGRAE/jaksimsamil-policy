@@ -5,6 +5,7 @@
 ## 공개 사이트 바로가기
 
 - [소개 홈페이지](https://ggongrae.github.io/jaksimsamil-policy/)
+- [앱 다운로드](https://ggongrae.github.io/jaksimsamil-policy/downloads.html)
 - [개인정보처리방침](https://ggongrae.github.io/jaksimsamil-policy/privacy_policy.html)
 - [서비스 이용약관](https://ggongrae.github.io/jaksimsamil-policy/terms.html)
 - [공지사항](https://ggongrae.github.io/jaksimsamil-policy/notices.html)
